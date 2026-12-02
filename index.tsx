@@ -6,7 +6,6 @@
 
 import { NavContextMenuPatchCallback } from "@api/ContextMenu";
 import { definePluginSettings } from "@api/Settings";
-import { Devs } from "@utils/constants";
 import definePlugin, { makeRange, OptionType } from "@utils/types";
 import type { Channel } from "@vencord/discord-types";
 import { findStoreLazy } from "@webpack";
@@ -156,7 +155,7 @@ const settings = definePluginSettings({
 
 export default definePlugin({
     name: "VoiceChatUtilities",
-    description: "This plugin allows you to perform multiple actions on an entire channel (move, mute, disconnect, etc.)",
+    description: "Perform multiple actions on an entire channel (move, mute, disconnect, etc.)",
     authors: [{
         name: "__azuree__",
         id: 451657007791996929n
